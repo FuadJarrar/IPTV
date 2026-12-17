@@ -1,6 +1,6 @@
 # Arab Countries Channel Status
 
-Last automated test: **2026-12-16 13:36:15 UTC**
+Last automated test: **2026-12-17 08:36:53 UTC**
 
 > Tests run from a GitHub-hosted runner. Geo-restricted streams may work in Jordan even when they fail here.
 
@@ -8,11 +8,11 @@ Last automated test: **2026-12-16 13:36:15 UTC**
 
 | Metric | Count |
 | --- | ---: |
-| Total playlist entries | 1093 |
-| Real streams tested | 399 |
-| Working | 337 |
-| Failed or restricted | 62 |
-| No public stream | 679 |
+| Total playlist entries | 1108 |
+| Real streams tested | 406 |
+| Working | 346 |
+| Failed or restricted | 60 |
+| No public stream | 687 |
 | Blocklisted | 15 |
 
 [Download detailed CSV](channel-status.csv)
@@ -21,12 +21,12 @@ Last automated test: **2026-12-16 13:36:15 UTC**
 
 | Country | Total | Tested | Working | Failed | No stream | Blocked |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Algeria | 44 | 14 | 11 | 3 | 30 | 0 |
+| Algeria | 45 | 15 | 12 | 3 | 30 | 0 |
 | Bahrain | 6 | 5 | 5 | 0 | 1 | 0 |
 | Comoros | 2 | 0 | 0 | 0 | 2 | 0 |
 | Djibouti | 8 | 0 | 0 | 0 | 8 | 0 |
 | Egypt | 116 | 20 | 15 | 5 | 96 | 0 |
-| Iraq | 140 | 58 | 48 | 10 | 82 | 0 |
+| Iraq | 140 | 58 | 49 | 9 | 82 | 0 |
 | Jordan | 62 | 19 | 17 | 2 | 43 | 0 |
 | Kuwait | 26 | 11 | 10 | 1 | 15 | 0 |
 | Lebanon | 48 | 30 | 25 | 5 | 18 | 0 |
@@ -34,25 +34,25 @@ Last automated test: **2026-12-16 13:36:15 UTC**
 | Mauritania | 16 | 1 | 1 | 0 | 15 | 0 |
 | Morocco | 30 | 9 | 8 | 1 | 21 | 0 |
 | Oman | 6 | 5 | 5 | 0 | 1 | 0 |
-| Palestine | 40 | 21 | 17 | 4 | 19 | 0 |
-| Qatar | 87 | 53 | 48 | 5 | 20 | 14 |
-| Saudi Arabia | 165 | 58 | 46 | 12 | 107 | 0 |
+| Palestine | 40 | 21 | 16 | 5 | 19 | 0 |
+| Qatar | 95 | 53 | 48 | 5 | 28 | 14 |
+| Saudi Arabia | 165 | 62 | 51 | 11 | 103 | 0 |
 | Somalia | 25 | 8 | 1 | 7 | 17 | 0 |
-| Sudan | 31 | 5 | 3 | 2 | 26 | 0 |
-| Syria | 30 | 10 | 10 | 0 | 20 | 0 |
+| Sudan | 32 | 5 | 3 | 2 | 27 | 0 |
+| Syria | 29 | 10 | 10 | 0 | 19 | 0 |
 | Tunisia | 28 | 4 | 4 | 0 | 24 | 0 |
-| United Arab Emirates | 135 | 60 | 55 | 5 | 74 | 1 |
-| Yemen | 22 | 4 | 4 | 0 | 18 | 0 |
+| United Arab Emirates | 139 | 60 | 56 | 4 | 78 | 1 |
+| Yemen | 24 | 6 | 6 | 0 | 18 | 0 |
 
 ## Test results
 
-- **Not tested — no public stream:** 679
-- **Working:** 337
-- **Not found (404):** 18
-- **Failed:** 17
+- **Not tested — no public stream:** 687
+- **Working:** 346
+- **Failed:** 18
 - **Restricted (403):** 16
+- **Not found (404):** 15
 - **Not tested — blocklisted:** 15
 - **Invalid stream:** 8
-- **Connection refused:** 1
 - **DNS failure:** 1
+- **Timeout:** 1
 - **Unauthorized (401):** 1
